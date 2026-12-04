@@ -8,6 +8,8 @@ It is deliberately **not an AI detector**. Its central proposition is that asses
 
 **Status:** prototype on synthetic data only. Not production. Live sandbox: https://ai-assessor-au.lovable.app (deliberately open, no sign-in, so every role can be tested end to end).
 
+**Related publication:** [*Making the open lane count: process evidence as a complement to secured assessment under the Assured Assessment Standard*](https://doi.org/10.5281/zenodo.23808655) (version record: [10.5281/zenodo.23808656](https://doi.org/10.5281/zenodo.23808656)).
+
 **Security note:** the Supabase publishable (anon) key in `.env` is intentionally public, as Supabase designs it to be. The service-role key is read from the server environment only and is not in this repository.
 
 ## Product purpose
